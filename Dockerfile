@@ -4,7 +4,7 @@
 ARG PUREFTPD_VERSION=1.0.54
 ARG PUREFTPD_COMMIT=3fe02789c4f0e5756f3f612e32edee9aa5d49455
 # renovate: datasource=docker depName=alpine versioning=docker
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 # renovate: datasource=docker depName=tonistiigi/xx versioning=docker
 ARG XX_VERSION=1.10.0
 
