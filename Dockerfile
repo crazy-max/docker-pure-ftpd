@@ -1,8 +1,8 @@
 # syntax=docker/dockerfile:1
 
 # renovate: datasource=github-tags depName=jedisct1/pure-ftpd
-ARG PUREFTPD_VERSION=1.0.54
-ARG PUREFTPD_COMMIT=3fe02789c4f0e5756f3f612e32edee9aa5d49455
+ARG PUREFTPD_VERSION=1.0.55
+ARG PUREFTPD_COMMIT=0267eb1d6588e1da833202b194d7362ca7e43baa
 # renovate: datasource=docker depName=alpine versioning=docker
 ARG ALPINE_VERSION=3.25
 # renovate: datasource=docker depName=tonistiigi/xx versioning=docker
